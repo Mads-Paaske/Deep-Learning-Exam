@@ -1,0 +1,21 @@
+
+# Trained embedding models (too large for GitHub; the notebooks recreate them)
+*.model
+*.npy
+
+# Downloaded datasets (the notebooks download them automatically)
+data/
+
+# Saved predictions
+*.pkl
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python and notebook caches
+__pycache__/
+.ipynb_checkpoints/
+
+# PyCharm settings
+.idea/
